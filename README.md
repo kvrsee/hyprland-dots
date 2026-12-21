@@ -1,7 +1,7 @@
 # hyprland-dots
 opinionated dotfiles
 
-these are my personal arch linux dots
+these are my personal arch linux dots (edit after 3 month, i did really hate hyprland and these dots even when i was using them)
 
 ![Screenshot](screenshots/fastfetch.png)
 
